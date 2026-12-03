@@ -38,14 +38,6 @@
 
 <p align="center"><sub>Click a card to open the full case study — architecture diagram, my responsibilities, challenges and lessons learned.</sub></p>
 
-### 🔎 More security work
-
-| Repository | What it is |
-|---|---|
-| 🛰️ **[THREATsite](https://github.com/Chourouuk/THREATsite)** · [live](https://chourouuk.github.io/THREATsite/) | Security awareness platform: 22 attack techniques as case files, mapped to MITRE ATT&CK — built during my internship |
-| 🎣 **[phishing_analysis](https://github.com/Chourouuk/phishing_analysis)** | Phishing email analyzer (Python) — threat detection |
-| 🔐 **[Password-Strength-Checker](https://github.com/Chourouuk/Password-Strength-Checker)** | Scores passwords on 6 criteria, constant-time comparison, masked output (Python) |
-| 🏥 **[CabinetMedical](https://github.com/Chourouuk/CabinetMedical)** | Medical practice app — ASP.NET Core, Identity roles, layered architecture |
 
 ## 🧰 Toolbox
 
